@@ -1,0 +1,23 @@
+=== Fan 1: Default Fan ===
+Fan speed: 0
+Fan on: false
+Fan radius: 6.0
+Fan color: white
+
+=== Fan 2: Custom Fan ===
+Fan speed: 3
+Fan on: true
+Fan radius: 10.0
+Fan color: blue
+
+=== Fan 1: Updated Settings ===
+Fan speed: 2
+Fan on: true
+Fan radius: 8.0
+Fan color: red
+
+=== Testing Getter Methods ===
+Speed: 2
+On: true
+Radius: 8.0
+Color: red

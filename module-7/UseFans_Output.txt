@@ -1,0 +1,39 @@
+MODULE 7 - FAN COLLECTION
+===========================
+Fan #1
+Fan Speed: 0
+Fan On: false
+Fan Radius: 6.0
+Fan Color: white
+---------------------------
+Fan #2
+Fan Speed: 1
+Fan On: true
+Fan Radius: 8.0
+Fan Color: Blue
+---------------------------
+Fan #3
+Fan Speed: 2
+Fan On: true
+Fan Radius: 10.0
+Fan Color: Red
+---------------------------
+Fan #4
+Fan Speed: 3
+Fan On: true
+Fan Radius: 12.0
+Fan Color: Black
+---------------------------
+Fan #5
+Fan Speed: 0
+Fan On: false
+Fan Radius: 6.0
+Fan Color: White
+---------------------------
+SINGLE FAN DISPLAY
+===========================
+Fan Speed: 3
+Fan On: true
+Fan Radius: 15.0
+Fan Color: Green
+---------------------------
